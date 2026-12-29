@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Un petit portable, vingt-quatre agents</title>
+<meta name="description" content="Un module, un agent, une machine louée : ce que cela coûte, ce que cela rapporte, et la place de Foyer, Kongruenz et Sluis.">
+<meta property="og:title" content="Un petit portable, vingt-quatre agents"><meta property="og:type" content="article"><meta property="og:url" content="https://gilmry.github.io/vingt-quatre-agents/"><meta property="og:image" content="https://gilmry.github.io/vingt-quatre-agents/couverture.jpg"><meta property="og:description" content="Un module, un agent, une machine louée : coûts, bénéfices et limites, en vidéo et en diapos.">
+<style>@font-face{font-family:Archivo;src:url(archivo.woff2);font-weight:400 800;font-display:swap}@font-face{font-family:"Public Sans";src:url(public-sans.woff2);font-weight:400 700;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#10262e;font:17px/1.6 "Public Sans",Arial,sans-serif;overflow-x:hidden}
+header{background:#10262e;color:#f3f1ea;padding:48px 16px 40px}header>*,main{max-width:760px;margin-inline:auto}
+h1,h2{font-family:Archivo,Arial,sans-serif;line-height:1.1}h1{font-size:clamp(34px,7vw,52px);margin:0 auto 28px}h2{font-size:28px;margin:44px 0 12px}
+video,img{display:block;width:100%;height:auto;border-radius:6px}img{margin:28px 0}main{padding:28px 16px 48px}a{color:#17606a}header a{color:#8fd0d0}li{margin-bottom:8px}.v{font-size:15px;margin-top:12px}
+#deck{background:#dfe8e5;padding:48px 16px 64px}#deck>*{max-width:1100px;margin-inline:auto}#deck h2{margin-top:0}article{margin-top:40px}
+.toile{width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:6px;position:relative}article p{max-width:760px;margin:14px 0 0}</style></head><body>
+<header><h1>Un petit portable, vingt-quatre agents</h1><video controls preload="metadata" poster="couverture.jpg" src="industrialisation.mp4"></video><p class="v">Vidéo commentée, 9 min 40. <a href="#deck">Voir les diapos et le texte de la voix</a>. Voix de synthèse : Piper, voix SIWIS, CC BY 4.0. Texte et images produits avec Claude.</p></header>
+<main><p>Mon portable a 4 cœurs et 8 Go de mémoire. En novembre, un seul projet qui compilait suffisait à le mettre à genoux. J’ai donc posé un verrou : chaque travail attendait son tour. Le portable respirait, mais ajouter un agent IA n’ajoutait qu’un agent qui attend.</p>
+<p>Le goulot n’était pas l’intelligence, c’était l’établi. Le 28 décembre, j’ai changé d’établi : <b>un module, un agent, une machine louée à l’heure</b>. Le portable pilote, les machines travaillent, et on les rend quand c’est fini.</p>
+<h2>Ce que cela donne</h2>
+<ul>
+<li><b>68 heures</b> de présence d’agents en <b>15 heures</b>.
+<li><b>109 essais</b> consignés au matin du 29 décembre. 38 ont échoué, sur des machines jetables plutôt que chez quelqu’un.
+<li><b>5,41 €</b> de machines, du 1er au 29 décembre.
+<li>Environ <b>630 $</b> de jetons au tarif public sur trois jours. J’ai un abonnement Max et des jetons offerts en fin d’année, mais retenez l’ordre de grandeur : la machine pèse un centième du total. Faire attendre un agent coûte plus cher que lui donner sa machine.
+</ul>
+<p>Et cela monte aussi haut que votre découpage le permet. Une frontière nette entre deux modules isole le code, et elle isole aussi le travail. Écrire les contrats, décider et relire, en revanche, ne se multiplie pas.</p>
+<h2>Trois chantiers, une même idée</h2>
+<ul>
+<li><b>Foyer</b> donne son squelette à chaque application : une méthode, des kits et des contrôles.
+<li><b>Kongruenz</b> est l’exosquelette : il est fait pour relier les applications, et il garde la preuve de qui a décidé quoi.
+<li><b>Sluis</b> est l’écluse : l’agent demande, une personne approuve, la machine applique.
+</ul>
+<img src="exo.jpg" width="1600" height="900" loading="lazy" alt="Schéma : les personnes et les agents, puis Kongruenz, l’exosquelette qui relie des applications nées des kits Foyer, puis Sluis, le sol">
+<p>Ils sont faits pour s’emboîter, et chacun peut vivre seul. Le raccord complet est encore en construction ; le premier module de Kongruenz est livré. La recette OpenTofu et Ansible du serveur unique est déjà publique, clé en main, de la location à la restitution. L’Archipel complet est en cours de publication.</p>
+<h2>Pourquoi je fais ça pendant mes vacances</h2>
+<p>Pour faire avancer tous mes projets, et tout reverser publiquement, afin que chacun puisse faire mûrir son propre écosystème. Plus de 500 commits en dix jours : mon portable demande sa retraite, et le sapin se sent négligé. Si vous reprenez ce travail, vous partez avec des recettes, des décisions écrites et 38 erreurs que vous n’aurez pas à refaire.</p>
+<p>Je compte créer une <b>ASBL</b> pour marier action sociale et bien commun numérique, et lui confier la gouvernance de l’ensemble. Futurs bénévoles et futurs membres sont les bienvenus.</p>
+<h2>Pour aller plus loin</h2>
+<ul>
+<li><b>Poser vos questions au projet</b> : le <a href="https://notebook.google.com/notebook/421c61cd-cdec-4818-8c87-8a474986f6dd">NotebookLM public</a>, avec un compte Google.
+<li><b>Lire et reprendre</b> : <a href="https://github.com/gilmry/foyer">Foyer</a>, <a href="https://github.com/gilmry/kongruenz">Kongruenz</a>, <a href="https://github.com/gilmry/sluis">Sluis</a>, <a href="https://github.com/gilmry/securiser-un-vps-libre">Sécuriser un VPS libre</a>.
+<li><b>Me parler</b> : je reste à disposition pour toute question, et j’offre un appel de 30 minutes aux membres de la communauté sur <a href="https://www.ecosolva.com">www.ecosolva.com</a>.
+</ul>
+<p>Gilles Maury</p></main>
+<section id="deck"><h2>Les diapos, avec le texte de la voix</h2><article id="diapo-1"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="couv" class="sombre">
+<h1 style="font-size:104px;max-width:1500px">Un petit portable, vingt-quatre agents</h1>
+<p class="chapo">Un module, un agent, une machine louée. Ce que cela coûte, ce que cela rapporte, jusqu’où cela monte.</p>
+<div style="position:absolute;left:128px;bottom:150px;display:flex;gap:16px;align-items:flex-end"><div style="width:150px;height:96px;border-radius:4px;background:#FF9A62"></div><div style="width:46px;height:40px;border-radius:4px;background:#5FAFB0"></div><div style="width:46px;height:62px;border-radius:4px;background:#2F8790"></div><div style="width:46px;height:84px;border-radius:4px;background:#5FAFB0"></div><div style="width:46px;height:106px;border-radius:4px;background:#2F8790"></div><div style="width:46px;height:128px;border-radius:4px;background:#5FAFB0"></div><div style="width:46px;height:40px;border-radius:4px;background:#2F8790"></div><div style="width:46px;height:62px;border-radius:4px;background:#5FAFB0"></div><div style="width:46px;height:84px;border-radius:4px;background:#2F8790"></div><div style="width:46px;height:106px;border-radius:4px;background:#5FAFB0"></div><div style="width:46px;height:128px;border-radius:4px;background:#2F8790"></div><div style="width:46px;height:40px;border-radius:4px;background:#5FAFB0"></div><div style="width:46px;height:62px;border-radius:4px;background:#2F8790"></div><div style="width:46px;height:84px;border-radius:4px;background:#5FAFB0"></div><div style="width:46px;height:106px;border-radius:4px;background:#2F8790"></div><div style="width:46px;height:128px;border-radius:4px;background:#5FAFB0"></div><div style="width:46px;height:40px;border-radius:4px;background:#2F8790"></div><div style="width:46px;height:62px;border-radius:4px;background:#5FAFB0"></div><div style="width:46px;height:84px;border-radius:4px;background:#2F8790"></div><div style="width:46px;height:106px;border-radius:4px;background:#5FAFB0"></div><div style="width:46px;height:128px;border-radius:4px;background:#2F8790"></div><div style="width:46px;height:40px;border-radius:4px;background:#5FAFB0"></div><div style="width:46px;height:62px;border-radius:4px;background:#2F8790"></div><div style="width:46px;height:84px;border-radius:4px;background:#5FAFB0"></div><div style="width:46px;height:106px;border-radius:4px;background:#2F8790"></div></div>
+<p class="source">Foyer et Sluis, 29 décembre 2026</p>
+
+</section></template></div><p>Un petit portable, et vingt-quatre agents. Voici comment on est passé d’une file d’attente à un atelier : un module, un agent, une machine louée. On verra ce que cela coûte, ce que cela rapporte, et jusqu’où cela monte.</p></article>
+<article id="diapo-2"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="trois" class="">
+<h2>Trois chantiers, trois questions</h2><div class="trois" style="margin-top:72px"><div class="cadre " style="padding:36px;gap:20px;min-height:430px"><div class="gros" style="font-size:72px;letter-spacing:-1px">Foyer</div><div class="nom" style="font-size:34px">Comment fabriquer ?</div><div class="et" style="font-size:30px">Une méthode, des kits et des contrôles pour construire un logiciel avec des agents, sans perdre la main.</div></div><div class="cadre super" style="padding:36px;gap:20px;min-height:430px"><div class="gros" style="font-size:72px;letter-spacing:-1px">Kongruenz</div><div class="nom" style="font-size:34px">Qui a décidé ?</div><div class="et" style="font-size:30px">L’exosquelette qui relie les applications et garde la preuve signée de chaque décision.</div></div><div class="cadre " style="padding:36px;gap:20px;min-height:430px"><div class="gros" style="font-size:72px;letter-spacing:-1px">Sluis</div><div class="nom" style="font-size:34px">Où cela tourne ?</div><div class="et" style="font-size:30px">L’écluse vers la mise en ligne : l’agent demande, une personne approuve, la machine applique.</div></div></div><p class="source">github.com/gilmry : <a href="https://github.com/gilmry/foyer" style="color:#17606A">foyer</a>, <a href="https://github.com/gilmry/kongruenz" style="color:#17606A">kongruenz</a>, <a href="https://github.com/gilmry/sluis" style="color:#17606A">sluis</a></p>
+
+</section></template></div><p>Avant de parler de machines, situons le décor. Il y a trois chantiers, et chacun répond à une question. Foyer : comment fabriquer un logiciel avec des agents, sans perdre la main ? Kongruenz : qui a décidé, et peut-on le prouver ? Sluis : où est-ce que cela tourne, et qui a autorisé la mise en ligne ? Prenons-les un par un.</p></article>
+<article id="diapo-3"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="foyer" class="">
+<h2>Foyer : une boucle, et un outil qui juge</h2><div class="cadre" style="position:absolute;left:128px;top:330px;width:290px;height:190px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Conception</div><div class="note" style="font-weight:400">Le besoin et le contrat, écrits d’abord</div></div><div class="cadre" style="position:absolute;left:492px;top:330px;width:290px;height:190px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Construction</div><div class="note" style="font-weight:400">L’agent écrit les tests, puis le code</div></div><div class="cadre" style="position:absolute;left:856px;top:330px;width:290px;height:190px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Résultat</div><div class="note" style="font-weight:400">Un module derrière ses ports</div></div><div class="app" style="position:absolute;left:1220px;top:330px;width:300px;height:190px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Évaluation</div><div class="note" style="font-weight:400">Des contrôles rendent vert ou rouge</div></div><div class="cadre" style="position:absolute;left:674px;top:650px;width:472px;height:130px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Amélioration</div><div class="note" style="font-weight:400">Le défaut trouvé devient une règle</div></div><div class="cadre" style="position:absolute;left:1580px;top:330px;width:212px;height:190px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;background:#F6D9C6"><div class="nom" style="font-size:30px">Vous</div><div class="note" style="font-weight:400">Vous en répondez</div></div><svg style="position:absolute;left:0;top:0" width="1920" height="1080" fill="none" stroke="#A83B0E" stroke-width="4"><path d="M418 425L476.0 425.0"/><path d="M492 425L476.0 433.0L476.0 417.0Z" fill="#A83B0E" stroke="none"/><path d="M782 425L840.0 425.0"/><path d="M856 425L840.0 433.0L840.0 417.0Z" fill="#A83B0E" stroke="none"/><path d="M1146 425L1204.0 425.0"/><path d="M1220 425L1204.0 433.0L1204.0 417.0Z" fill="#A83B0E" stroke="none"/><path d="M1520 425L1564.0 425.0"/><path d="M1580 425L1564.0 433.0L1564.0 417.0Z" fill="#A83B0E" stroke="none"/><path d="M1370 520L1370 715L1162.0 715.0"/><path d="M1146 715L1162.0 707.0L1162.0 723.0Z" fill="#A83B0E" stroke="none"/><path d="M674 715L273 715L273.0 536.0"/><path d="M273 520L281.0 536.0L265.0 536.0Z" fill="#A83B0E" stroke="none"/></svg><p style="position:absolute;left:128px;top:846px;width:1664px;font-size:36px;font-weight:600;line-height:1.25">L’agent ne juge pas son travail : un outil le mesure, une personne en répond.</p><p class="source">Source : Boucle de rétroaction, Foyer. Trois kits de départ : Python, Rust et PHP</p>
+
+</section></template></div><p>Foyer est une boucle. On conçoit : le besoin et le contrat sont écrits d’abord. L’agent construit : les tests, puis le code. On obtient un module, isolé derrière ses ports. Puis des contrôles automatiques rendent leur verdict, vert ou rouge. Et chaque défaut trouvé améliore le tour suivant. L’idée centrale est simple : l’agent ne juge pas son propre travail. Un outil le mesure, et une personne en répond. Trois kits de départ, en Python, en Rust et en PHP, donnent tout cela dès le premier jour.</p></article>
+<article id="diapo-4"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="kongruenz" class="">
+<h2>Kongruenz : une décision laisse une preuve</h2><div class="cadre" style="position:absolute;left:128px;top:260px;width:400px;height:150px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;border-style:dashed"><div class="nom" style="font-size:30px">Un agent</div><div class="note" style="font-weight:400">Il peut proposer, jamais consentir</div></div><div class="cadre" style="position:absolute;left:128px;top:470px;width:400px;height:150px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;background:#F6D9C6"><div class="nom" style="font-size:30px">Une personne nommée</div><div class="note" style="font-weight:400">Elle consent avec son propre jeton</div></div><div class="app" style="position:absolute;left:660px;top:365px;width:330px;height:150px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">La décision</div><div class="note" style="font-weight:400">Une forme fermée, sans texte libre</div></div><div class="cadre super" style="position:absolute;left:1122px;top:365px;width:670px;height:150px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Un journal chaîné et signé</div><div class="note" style="font-weight:400">Une ligne changée après coup se voit</div></div><div class="cadre" style="position:absolute;left:1122px;top:620px;width:670px;height:130px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Des vues</div><div class="note" style="font-weight:400">Elles se reconstruisent à partir des faits</div></div><svg style="position:absolute;left:0;top:0" width="1920" height="1080" fill="none" stroke="#A83B0E" stroke-width="4"><path d="M528 335L594 335L594 415L644.0 415.0"/><path d="M660 415L644.0 423.0L644.0 407.0Z" fill="#A83B0E" stroke="none"/><path d="M528 545L594 545L594 465L644.0 465.0"/><path d="M660 465L644.0 473.0L644.0 457.0Z" fill="#A83B0E" stroke="none"/><path d="M990 440L1106.0 440.0"/><path d="M1122 440L1106.0 448.0L1106.0 432.0Z" fill="#A83B0E" stroke="none"/><path d="M1457 515L1457.0 604.0"/><path d="M1457 620L1449.0 604.0L1465.0 604.0Z" fill="#A83B0E" stroke="none"/></svg><p style="position:absolute;left:128px;top:846px;width:1664px;font-size:36px;font-weight:600;line-height:1.25">Six mois plus tard, on sait qui a dit oui, à quoi, et que rien n’a bougé.</p><p class="source">Source : README de Kongruenz</p>
+
+</section></template></div><p>Kongruenz garde la mémoire des décisions. Un agent peut proposer, mais il ne consent jamais. C’est une personne nommée qui dit oui, avec son propre jeton. La décision a une forme fermée, sans texte libre où glisser autre chose. Elle entre dans un journal chaîné et signé : si quelqu’un change une ligne après coup, cela se voit. Six mois plus tard, on sait qui a dit oui, à quoi, et que rien n’a bougé.</p></article>
+<article id="diapo-5"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="sluis" class="">
+<h2>Sluis : une écluse, jamais deux portes ouvertes</h2><div class="cadre" style="position:absolute;left:128px;top:370px;width:310px;height:180px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">L’agent</div><div class="note" style="font-weight:400">Mesure, propose et demande</div></div><div class="app" style="position:absolute;left:540px;top:370px;width:330px;height:180px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Première porte</div><div class="note" style="font-weight:400">Le plan est figé : on sait exactement ce qui va changer</div></div><div class="cadre" style="position:absolute;left:972px;top:370px;width:330px;height:180px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;background:#F6D9C6"><div class="nom" style="font-size:30px">Une personne</div><div class="note" style="font-weight:400">Approuve ce plan-là, et aucun autre</div></div><div class="app" style="position:absolute;left:1404px;top:370px;width:388px;height:180px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Seconde porte</div><div class="note" style="font-weight:400">Un exécutant sans IA applique, avec ses propres clés</div></div><div class="cadre super" style="position:absolute;left:540px;top:650px;width:762px;height:110px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Sluis ne détient pas les clés de la production</div></div><svg style="position:absolute;left:0;top:0" width="1920" height="1080" fill="none" stroke="#A83B0E" stroke-width="4"><path d="M438 460L524.0 460.0"/><path d="M540 460L524.0 468.0L524.0 452.0Z" fill="#A83B0E" stroke="none"/><path d="M870 460L956.0 460.0"/><path d="M972 460L956.0 468.0L956.0 452.0Z" fill="#A83B0E" stroke="none"/><path d="M1302 460L1388.0 460.0"/><path d="M1404 460L1388.0 468.0L1388.0 452.0Z" fill="#A83B0E" stroke="none"/></svg><p style="position:absolute;left:128px;top:846px;width:1664px;font-size:36px;font-weight:600;line-height:1.25">Même piégé, l’agent ne peut que demander.</p><p class="source">Sluis veut dire « écluse » en néerlandais. Source : README de Sluis</p>
+
+</section></template></div><p>Sluis veut dire écluse, en néerlandais. Une écluse n’ouvre jamais ses deux portes en même temps. L’agent mesure, propose, et demande. À la première porte, le plan est figé : on sait exactement ce qui va changer. Une personne approuve ce plan-là, et aucun autre. À la seconde porte, un exécutant sans intelligence artificielle l’applique, avec ses propres clés. Sluis ne détient pas les clés de la production. Même piégé, l’agent ne peut que demander.</p></article>
+<article id="diapo-6"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="exo" class="">
+<h2>Un exosquelette autour d’applications autonomes</h2><div class="cadre" style="position:absolute;left:128px;top:220px;width:1664px;height:92px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;background:#F6D9C6;flex-direction:row;align-items:center;justify-content:center;gap:24px"><div class="nom" style="font-size:30px">Des personnes et des agents</div></div><div class="cadre super" style="position:absolute;left:128px;top:366px;width:1664px;height:330px;box-sizing:border-box;padding:0"></div><div class="nom" style="position:absolute;left:164px;top:384px;color:#F3F1EA;font-size:32px">Kongruenz, l’exosquelette : il relie et il garde la preuve</div><div class="cadre" style="position:absolute;left:164px;top:452px;width:380px;height:140px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Application A</div><div class="note" style="font-weight:400">Kit Foyer en Rust</div></div><div class="cadre" style="position:absolute;left:568px;top:452px;width:380px;height:140px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Application B</div><div class="note" style="font-weight:400">Kit Foyer en Python</div></div><div class="cadre" style="position:absolute;left:972px;top:452px;width:380px;height:140px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Application C</div><div class="note" style="font-weight:400">Kit Foyer en PHP</div></div><div class="cadre" style="position:absolute;left:1376px;top:452px;width:380px;height:140px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Le cockpit</div><div class="note" style="font-weight:400">Un module comme un autre</div></div><div class="note" style="position:absolute;left:164px;top:624px;color:#FF9A62;font-weight:700">Les intentions descendent. Les faits remontent.</div><div class="note" style="position:absolute;left:1090px;top:624px;width:666px;text-align:right;color:#F3F1EA">Aucun centre caché : chaque pièce se débranche</div><div class="app" style="position:absolute;left:128px;top:750px;width:1664px;height:92px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;align-items:center"><div class="nom" style="font-size:30px">Sluis, le sol : machines, mises en ligne, copies, retours</div></div><svg style="position:absolute;left:0;top:0" width="1920" height="1080" fill="none" stroke="#A83B0E" stroke-width="4"><path d="M700 312L700.0 350.0"/><path d="M700 366L692.0 350.0L708.0 350.0Z" fill="#A83B0E" stroke="none"/><path d="M1220 366L1220.0 328.0"/><path d="M1220 312L1228.0 328.0L1212.0 328.0Z" fill="#A83B0E" stroke="none"/><path d="M700 696L700.0 734.0"/><path d="M700 750L692.0 734.0L708.0 734.0Z" fill="#A83B0E" stroke="none"/><path d="M1220 750L1220.0 712.0"/><path d="M1220 696L1228.0 712.0L1212.0 712.0Z" fill="#A83B0E" stroke="none"/></svg><p style="position:absolute;left:128px;top:872px;width:1664px;font-size:36px;font-weight:600;line-height:1.25">Foyer donne le squelette à chaque application. Kongruenz les fait agir ensemble.</p><p class="source">Source : RFC de l’exosquelette, Kongruenz. Premier module livré : le rôle d’associé</p>
+
+</section></template></div><p>Voici l’image d’ensemble : un exosquelette. Chaque application naît d’un kit Foyer, qui lui donne son squelette. Elle peut être en Rust, en Python ou en PHP, et elle tient debout toute seule. Kongruenz vient autour, comme un exosquelette : il ne remplace pas les muscles, il les relie. Les intentions descendent, les faits remontent, et les décisions laissent une preuve. Même le tableau de bord n’est qu’un module parmi d’autres. Il n’y a pas de centre caché : on débranche une pièce, et les autres continuent. Et sous tout cela, Sluis est le sol : les machines, les mises en ligne, les copies et les retours. L’exosquelette grandit module par module : le premier, le rôle d’associé, est livré.</p></article>
+<article id="diapo-7"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="synergie" class="">
+<h2>Ensemble : fabriquer, décider, mettre en ligne</h2><div class="cadre" style="position:absolute;left:128px;top:330px;width:440px;height:240px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Foyer fabrique</div><div class="note" style="font-weight:400">Un module, ses preuves, une version précise</div></div><div class="cadre super" style="position:absolute;left:740px;top:330px;width:440px;height:240px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Kongruenz garde l’accord</div><div class="note" style="font-weight:400">Une personne nommée dit oui à cette version</div></div><div class="cadre" style="position:absolute;left:1352px;top:330px;width:440px;height:240px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;"><div class="nom" style="font-size:30px">Sluis met en ligne</div><div class="note" style="font-weight:400">Cette version, et rien d’autre</div></div><div class="brique" style="position:absolute;left:434px;top:680px;width:1052px;height:100px;box-sizing:border-box;padding:20px 22px;display:flex;flex-direction:column;gap:8px;justify-content:center;align-items:center"><div class="nom" style="font-size:30px">Les défauts et l’usage réel reviennent à la conception</div></div><svg style="position:absolute;left:0;top:0" width="1920" height="1080" fill="none" stroke="#A83B0E" stroke-width="4"><path d="M568 450L724.0 450.0"/><path d="M740 450L724.0 458.0L724.0 442.0Z" fill="#A83B0E" stroke="none"/><path d="M1180 450L1336.0 450.0"/><path d="M1352 450L1336.0 458.0L1336.0 442.0Z" fill="#A83B0E" stroke="none"/><path d="M1572 570L1572 730L1502.0 730.0"/><path d="M1486 730L1502.0 722.0L1502.0 738.0Z" fill="#A83B0E" stroke="none"/><path d="M434 730L348 730L348.0 586.0"/><path d="M348 570L356.0 586.0L340.0 586.0Z" fill="#A83B0E" stroke="none"/></svg><div class="eti" style="position:absolute;left:584px;top:404px;width:140px;text-align:center">demande</div><div class="eti" style="position:absolute;left:1196px;top:404px;width:140px;text-align:center">accord</div><p style="position:absolute;left:128px;top:846px;width:1664px;font-size:36px;font-weight:600;line-height:1.25">Construits l’un avec l’autre : chacun sert de banc d’essai aux deux autres.</p><p class="source">Sources : ADR-019 de Kongruenz et ADR-047 de Sluis, acceptés. Le raccord complet est en construction</p>
+
+</section></template></div><p>Suivons maintenant une version, du code à la mise en ligne. Foyer fabrique un module, avec ses preuves, dans une version précise. Kongruenz recueille l’accord d’une personne nommée sur cette version. Sluis met en ligne cette version, et rien d’autre. Puis les défauts et l’usage réel reviennent nourrir la conception. Le raccord complet est encore en construction, mais la synergie joue déjà : la méthode de Foyer construit Kongruenz et Sluis, et chaque panne trouvée chez l’un améliore les autres.</p></article>
+<article id="diapo-8"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="seul" class="eau">
+<h2>Et chacun peut vivre seul</h2><table style="font-size:30px"><tr><th style="width:300px">Vous prenez</th><th style="width:640px">Si votre besoin est</th><th>Vous gardez</th></tr><tr><td class="cle">Foyer</td><td>mieux construire avec des agents</td><td>votre langage, votre hébergeur</td></tr><tr><td class="cle">Kongruenz</td><td>prouver des décisions prises à plusieurs</td><td>vos outils et votre façon de livrer</td></tr><tr><td class="cle">Sluis</td><td>mettre en ligne sous contrôle humain</td><td>votre application, votre méthode</td></tr><tr><td class="cle">Une recette</td><td>sécuriser un seul serveur, ce week-end</td><td>tout le reste</td></tr></table><p style="font-size:36px;font-weight:600;margin-top:56px;max-width:1650px">Ils se parlent par des contrats écrits. Rien n’oblige à tout prendre, rien n’empêche de partir.</p><p class="source">Code ouvert : chaque dépôt porte sa licence</p>
+
+</section></template></div><p>Mais rien n’oblige à tout prendre. Vous voulez seulement mieux construire avec des agents ? Prenez Foyer, et gardez votre langage et votre hébergeur. Prouver des décisions prises à plusieurs ? Kongruenz suffit. Mettre en ligne sous contrôle humain ? Sluis suffit. Et si vous voulez juste sécuriser un serveur ce week-end, prenez une seule recette. Les trois se parlent par des contrats écrits. C’est la même idée partout : des modules qui s’emboîtent, et qui se détachent.</p></article>
+<article id="diapo-9"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="poste" class="">
+<h2>Au départ, un établi trop petit</h2>
+<div class="split"><div class="gauche" style="width:560px"><div class="cadre super" style="padding:40px"><div class="nom" style="font-size:36px">Le poste</div><div class="et">4 cœurs physiques</div><div class="et">8 Go de mémoire</div><div class="et">Plusieurs projets, un seul ventilateur</div></div></div>
+<div class="droite" style="gap:32px"><div><div class="eti">10 novembre</div><div class="et">Un seul projet compile, et le poste devient inutilisable.</div></div><div><div class="eti">26 novembre</div><div class="et">On pose un verrou : chaque travail lourd attend son tour.</div></div><div><div class="eti">28 décembre</div><div class="et"><b>« Joue tout sur des machines OVH louées, on va aller droit au but. »</b></div></div></div></div>
+<p style="font-size:36px;font-weight:600;margin-top:64px">Le goulot n’était pas l’intelligence, c’était l’établi.</p>
+<p class="source">Source : journal de travail du projet</p>
+
+</section></template></div><p>Revenons à la fabrication, et à l’idée qui a tout accéléré. Tout part d’un portable modeste : quatre cœurs, huit gigas de mémoire, et plusieurs projets qui se le disputent. En novembre, un seul projet qui compile suffit à le rendre inutilisable. On pose alors un verrou : chacun attend son tour. Le poste respire, mais le travail fait la queue. Ajouter un agent n’ajoute qu’un agent qui attend. Le vingt-huit décembre, Gilles Maury tranche : on joue tout sur des machines louées, et on va droit au but. Le goulot n’était pas l’intelligence. C’était l’établi.</p></article>
+<article id="diapo-10"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="atelier" class="">
+<h2>Le poste pilote, les machines travaillent</h2>
+<div style="position:absolute;left:128px;top:240px;width:360px;height:600px;box-sizing:border-box" class="cadre super"><div class="nom" style="font-size:36px">Le poste</div><div class="note">Écrit les contrats, découpe, donne les briefs, réunit les branches.</div><div class="note" style="margin-top:auto;color:#FF9A62;font-weight:700">Ne calcule pas.</div></div>
+<div style="position:absolute;left:620px;top:240px;width:660px;height:132px;box-sizing:border-box;padding:18px 24px;gap:10px" class="cadre"><div class="nom">Module A</div><div class="rang" style="gap:16px"><div class="app" style="padding:10px 16px">Un agent</div><div class="brique" style="padding:10px 16px">Une machine louée</div></div></div><div style="position:absolute;left:620px;top:396px;width:660px;height:132px;box-sizing:border-box;padding:18px 24px;gap:10px" class="cadre"><div class="nom">Module B</div><div class="rang" style="gap:16px"><div class="app" style="padding:10px 16px">Un agent</div><div class="brique" style="padding:10px 16px">Une machine louée</div></div></div><div style="position:absolute;left:620px;top:552px;width:660px;height:132px;box-sizing:border-box;padding:18px 24px;gap:10px" class="cadre"><div class="nom">Module C</div><div class="rang" style="gap:16px"><div class="app" style="padding:10px 16px">Un agent</div><div class="brique" style="padding:10px 16px">Une machine louée</div></div></div><div style="position:absolute;left:620px;top:708px;width:660px;height:132px;box-sizing:border-box;padding:18px 24px;gap:10px" class="cadre"><div class="nom">Module D</div><div class="rang" style="gap:16px"><div class="app" style="padding:10px 16px">Un agent</div><div class="brique" style="padding:10px 16px">Une machine louée</div></div></div>
+<div style="position:absolute;left:1412px;top:240px;width:380px;height:288px;box-sizing:border-box" class="cadre"><div class="nom">Un autre agent relit</div><div class="note">Il ouvre les sorties gardées avant de croire un rapport.</div></div>
+<div style="position:absolute;left:1412px;top:552px;width:380px;height:288px;box-sizing:border-box;background:#F6D9C6" class="cadre"><div class="nom">Une personne décide</div><div class="note">Fusion, production et choix irréversibles ne se délèguent pas.</div></div>
+<svg style="position:absolute;left:0;top:0" width="1920" height="1080" fill="none" stroke="#A83B0E" stroke-width="4"><path d="M488 306H606"/><path d="M1280 306H1398"/><path d="M620 306l-16 -8v16z M1412 306l-16 -8v16z" fill="#A83B0E" stroke="none"/><path d="M488 462H606"/><path d="M1280 462H1398"/><path d="M620 462l-16 -8v16z M1412 462l-16 -8v16z" fill="#A83B0E" stroke="none"/><path d="M488 618H606"/><path d="M1280 618H1398"/><path d="M620 618l-16 -8v16z M1412 618l-16 -8v16z" fill="#A83B0E" stroke="none"/><path d="M488 774H606"/><path d="M1280 774H1398"/><path d="M620 774l-16 -8v16z M1412 774l-16 -8v16z" fill="#A83B0E" stroke="none"/></svg>
+<p class="source">Source : skill « Industrialiser la fabrication », Foyer</p>
+
+</section></template></div><p>Voici l’atelier. Le poste pilote : il écrit les contrats, il découpe, il donne les consignes, il réunit les branches. Mais il ne calcule plus. Chaque module reçoit un agent, et chaque agent reçoit sa propre machine, louée à l’heure. Il peut y compiler, y tester, et même la casser, sans gêner personne. Ensuite, un autre agent relit : il ouvre les résultats avant de croire le rapport. Et une personne décide. La fusion, la production et les choix irréversibles ne se délèguent pas.</p></article>
+<article id="diapo-11"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="regles" class="">
+<h2>Cinq fois « un »</h2>
+<table style="font-size:30px"><tr><th style="width:520px">Un…</th><th>Parce que</th></tr>
+<tr><td class="cle">module</td><td>un contrat écrit dit à l’agent où s’arrêter</td></tr>
+<tr><td class="cle">agent</td><td>un objectif, une consigne, un rapport</td></tr>
+<tr><td class="cle">copie de travail</td><td>deux agents n’écrivent jamais dans le même fichier</td></tr>
+<tr class="choix"><td class="cle" style="padding-left:16px">machine louée</td><td>ses calculs, ses pannes et ses ports n’appartiennent qu’à lui</td></tr>
+<tr><td class="cle">relecteur différent</td><td>personne ne se donne son propre vert</td></tr></table>
+<p style="font-size:36px;font-weight:600;margin-top:56px">Données fictives et secrets jetables : on doit pouvoir tout perdre.</p>
+<p class="source">Source : skill « Industrialiser la fabrication », Foyer</p>
+
+</section></template></div><p>La règle tient en cinq fois « un ». Un module, parce qu’un contrat écrit dit à l’agent où s’arrêter. Un agent, avec un objectif, une consigne et un rapport. Une copie de travail, pour que deux agents n’écrivent jamais dans le même fichier. Une machine louée, dont les calculs et les pannes n’appartiennent qu’à lui. Et un relecteur différent, parce que personne ne se donne son propre vert. Le tout avec des données fictives et des secrets jetables : on doit pouvoir tout perdre.</p></article>
+<article id="diapo-12"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="sequence" class="eau">
+<h2>Du contrat à la machine rendue</h2>
+<div class="trois" style="gap:56px 48px;margin-top:64px"><div><div class="eti">1</div><div class="nom" style="font-size:34px">Écrire le contrat</div><div class="et" style="margin-top:8px;font-size:28px">Avant les agents, pas après</div></div><div><div class="eti">2</div><div class="nom" style="font-size:34px">Découper</div><div class="et" style="margin-top:8px;font-size:28px">Un agent par module</div></div><div><div class="eti">3</div><div class="nom" style="font-size:34px">Louer</div><div class="et" style="margin-top:8px;font-size:28px">Par une recette, jamais à la main</div></div><div><div class="eti">4</div><div class="nom" style="font-size:34px">Fabriquer</div><div class="et" style="margin-top:8px;font-size:28px">Rouge, vert, bleu, sur la machine</div></div><div><div class="eti">5</div><div class="nom" style="font-size:34px">Relire</div><div class="et" style="margin-top:8px;font-size:28px">Un autre agent, puis une personne</div></div><div><div class="eti">6</div><div class="nom" style="font-size:34px">Réunir</div><div class="et" style="margin-top:8px;font-size:28px">Une branche à la fois, contrôles rejoués</div></div><div><div class="eti">7</div><div class="nom" style="font-size:34px">Rendre</div><div class="et" style="margin-top:8px;font-size:28px">Dès que les preuves sont rapatriées</div></div><div><div class="eti">8</div><div class="nom" style="font-size:34px">Compter</div><div class="et" style="margin-top:8px;font-size:28px">Machines, jetons, essais, échecs</div></div><div><div class="eti">9</div><div class="nom" style="font-size:34px">Recommencer</div><div class="et" style="margin-top:8px;font-size:28px">La recette est prête pour demain</div></div></div>
+<p class="source">Source : skill « Industrialiser la fabrication », Foyer</p>
+
+</section></template></div><p>Une journée suit toujours le même ordre. On écrit le contrat avant de lancer les agents. On découpe : un agent par module. On loue les machines par une recette, jamais à la main. On fabrique, tests d’abord. On fait relire, puis on réunit les branches une par une. On rend la machine dès que les preuves sont à l’abri. Et on compte : les machines, les jetons, les essais, les échecs. Le lendemain, la recette est prête.</p></article>
+<article id="diapo-13"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="cout" class="">
+<h2>La machine est presque gratuite, l’intelligence non</h2>
+<div class="rang" style="margin-top:72px;gap:64px"><div><div class="gros" style="color:#1F6F78">5,41 €</div><p class="leg">de machines louées, adresses publiques comprises, <b>du 1er au 29 décembre</b></p></div><div><div class="gros" style="color:#A83B0E">630 $</div><p class="leg">de jetons environ, <b>au tarif public</b>, pour trois jours d’agents et de pilotage</p></div></div>
+<div class="barre" style="margin-top:56px;width:1664px"><div style="width:16px;background:#1F6F78"></div><div class="a" style="flex:1;line-height:52px;padding-left:24px;font-weight:700;font-size:24px">Les machines pèsent environ un centième des jetons</div></div>
+<p class="et" style="margin-top:48px;max-width:1600px">Payé ici par un abonnement Max et des jetons offerts en fin d’année. Une machine à 4 cœurs coûte 0,30 € pour huit heures : <b>faire attendre un agent coûte plus cher que sa machine.</b></p>
+<p class="source">Console OVHcloud, hors taxes, au 29 décembre 2026 ; jetons comptés dans les journaux, tarif public de Claude Opus 5.6</p>
+
+</section></template></div><p>Parlons d’argent. Les machines louées ont coûté cinq euros quarante et un, du premier au vingt-neuf décembre. Les jetons, eux, représentent environ six cent trente dollars au tarif public, pour trois jours. Ici, ils sont couverts par un abonnement Max et par des jetons offerts en fin d’année. Mais l’ordre de grandeur est la leçon : la machine pèse un centième du total. Huit heures d’une machine à quatre cœurs coûtent trente centimes. Faire attendre un agent coûte plus cher que lui donner sa machine.</p></article>
+<article id="diapo-14"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="gain" class="">
+<h2>Quinze heures qui en contiennent soixante-huit</h2>
+<div class="trois" style="margin-top:72px"><div><div class="gros" style="color:#1F6F78">68 h</div><p class="leg">de présence d’agents en 15 heures, soit <b>quatre à cinq à la fois</b></p></div><div><div class="gros" style="color:#A83B0E">38</div><p class="leg">essais rouges <b>sur 109</b>, sur des machines jetables à quelques centimes</p></div><div><div class="gros" style="color:#1F6F78">26</div><p class="leg">essais passés <b>du rouge au vert</b> avant toute mise en production</p></div></div>
+<p style="font-size:36px;font-weight:600;margin-top:88px;max-width:1600px">Un échec à trois centimes ici, c’est une panne de moins chez quelqu’un.</p>
+<p class="source">Du 28 décembre 16 h au 29 à 7 h 30 pour les agents ; registre des essais du 27 au 29 décembre 2026</p>
+
+</section></template></div><p>Et ce que cela rapporte. En quinze heures, les agents ont cumulé soixante-huit heures de présence : quatre à cinq travaillaient en même temps. Cent neuf essais sont consignés, et trente-huit ont échoué. C’est une bonne nouvelle : ils ont échoué sur des machines jetables, à quelques centimes. Vingt-six sont ensuite passés du rouge au vert, avant toute mise en production. Un échec ici, c’est une panne de moins chez quelqu’un.</p></article>
+<article id="diapo-15"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="echelle" class="">
+<h2>Les frontières du code fixent le nombre d’agents</h2>
+<div class="split" style="gap:64px"><div class="cadre" style="flex:1;padding:36px"><div class="nom" style="font-size:34px">Ce qui se multiplie</div><div class="app" style="font-size:28px">Un module derrière ses ports</div><div class="app" style="font-size:28px">Un adaptateur</div><div class="app" style="font-size:28px">Un parcours d’écran</div><div class="app" style="font-size:28px">Un exercice de panne</div></div><div class="cadre" style="flex:1;padding:36px"><div class="nom" style="font-size:34px">Ce qui ne se multiplie pas</div><div class="brique" style="font-size:28px;background:#F6D9C6">Écrire les contrats</div><div class="brique" style="font-size:28px;background:#F6D9C6">Décider</div><div class="brique" style="font-size:28px;background:#F6D9C6">Relire</div><div class="brique" style="font-size:28px;background:#F6D9C6">Réunir les branches</div></div></div>
+<p style="font-size:36px;font-weight:600;margin-top:56px;max-width:1650px">La même frontière isole le code et le travail. Autant d’agents que de modules nets, pas un de plus.</p>
+<p class="source">Source : skill « Industrialiser la fabrication », Foyer</p>
+
+</section></template></div><p>Jusqu’où cela monte ? C’est là que l’architecture modulaire de Foyer prend tout son sens. Un domaine isolé derrière ses ports, un contrat d’interface écrit d’abord : cette frontière protège le code, et elle sépare aussi le travail. Deux agents avancent sans se parler, parce que le contrat parle pour eux. On peut donc ajouter autant d’agents que l’on a de modules bien séparés. Ce qui ne se multiplie pas, c’est écrire les contrats, décider, relire et réunir. Quand cette part devient le goulot, il faut une personne de plus, ou un découpage plus net.</p></article>
+<article id="diapo-16"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="cle" class="">
+<h2>Clé en main : la recette remplace les souvenirs</h2>
+<div class="rang" style="margin-top:64px;gap:40px"><div class="cadre" style="padding:32px"><div class="eti">Louer</div><div class="nom" style="font-size:34px">OpenTofu</div><div class="et" style="font-size:28px">Le plan montre la machine et son prix avant de payer</div></div><div class="cadre" style="padding:32px"><div class="eti">Préparer</div><div class="nom" style="font-size:34px">Ansible</div><div class="et" style="font-size:28px">Ports fermés, mises à jour, disque : rejouable autant de fois qu’il faut</div></div><div class="cadre" style="padding:32px"><div class="eti">Rendre</div><div class="nom" style="font-size:34px">Une commande</div><div class="et" style="font-size:28px">La machine disparaît, la recette reste</div></div></div>
+<div class="cadre hote" style="margin-top:48px;padding:32px"><div class="et"><b>Déjà public</b> : le serveur unique, de la location à la restitution, dans « securiser-un-vps-libre ».</div><div class="et"><b>En cours de publication</b> : l’Archipel complet, dans « sluis », avec ses exercices et son manuel.</div></div>
+<p class="source">github.com/gilmry : <a href="https://github.com/gilmry/foyer" style="color:#17606A">foyer</a>, <a href="https://github.com/gilmry/sluis" style="color:#17606A">sluis</a>, <a href="https://github.com/gilmry/kongruenz" style="color:#17606A">kongruenz</a>, <a href="https://github.com/gilmry/securiser-un-vps-libre" style="color:#17606A">securiser-un-vps-libre</a>. État du 29 décembre 2026</p>
+
+</section></template></div><p>Une machine qu’on jette tous les jours oblige à écrire la recette. Un premier outil, OpenTofu, loue la machine, en montrant le plan et le prix avant de payer. L’outil Ansible la prépare, autant de fois qu’il le faut. Une commande la rend. Le serveur unique se rejoue ainsi de bout en bout, clé en main, dans un dépôt déjà public. L’Archipel complet suit le même chemin, avec ses exercices de panne et son manuel : sa publication est en cours.</p></article>
+<article id="diapo-17"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="fleurs" class="eau">
+<h2>Bilan des vacances : un sapin, et 500 commits</h2>
+<div class="split" style="margin-top:56px"><div class="gauche" style="width:720px;gap:36px"><div><div class="gros">500+</div><p class="leg">commits en dix jours, sur quatre projets ouverts</p></div><div><div class="gros">38</div><p class="leg">machines louées. Le portable, lui, demande sa retraite.</p></div></div>
+<div class="droite"><div class="cadre super" style="padding:40px;gap:22px"><div class="nom" style="font-size:36px">Pour qui reprend le travail</div><div class="et">Des recettes, pas des souvenirs</div><div class="et">Des erreurs déjà payées, avec leur leçon</div><div class="et">Des décisions écrites, avec leurs raisons</div><div class="et">Une méthode qui tient sur un petit poste</div></div></div></div>
+<p class="source">Commits de toutes les branches depuis le 20 décembre 2026, ceux des agents compris</p>
+
+</section></template></div><p>Une pause pour les fleurs, car elles sont méritées. Pendant que d’autres digéraient la bûche, Gilles Maury a consacré ses vacances à faire avancer tous ses projets à la fois. Plus de cinq cents contributions au code en dix jours. Trente-huit machines louées. Le sapin clignotait, le ventilateur aussi, et le portable demande officiellement sa retraite. Soyons honnêtes, c’est un peu monstrueux. Mais regardez ce que reçoit la personne qui reprend le travail : des recettes au lieu de souvenirs, des erreurs déjà payées, des décisions écrites avec leurs raisons, et une méthode qui tient sur un petit poste. Elle peut commencer là où tout cela s’arrête, sans refaire les trente-huit échecs.</p></article>
+<article id="diapo-18"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="apprendre" class="">
+<h2>Pour aller plus loin, à votre rythme</h2><div class="rang" style="margin-top:72px;gap:40px"><div class="cadre super" style="padding:40px;gap:20px;flex:1.3"><div class="eti" style="color:#FF9A62">Poser vos questions</div><div class="nom" style="font-size:44px">Le NotebookLM public</div><div class="et">Il explique tout le projet et répond à vos questions, à partir des documents. Un compte Google suffit.</div></div><div class="cadre" style="padding:40px;gap:20px"><div class="eti">Lire</div><div class="nom" style="font-size:44px">La documentation</div><div class="et">Le site de Foyer, ses decks et ses kits : <a href="https://gilmry.github.io/foyer/" style="color:#17606A">gilmry.github.io/foyer</a></div></div><div class="cadre" style="padding:40px;gap:20px;background:#F6D9C6"><div class="eti">Parler</div><div class="nom" style="font-size:44px">Gilles Maury</div><div class="et">À votre disposition pour toute question, sur <a href="https://www.ecosolva.com" style="color:#10262E">www.ecosolva.com</a></div></div></div><p style="font-size:30px;margin-top:56px">Le lien du NotebookLM est au bas de cette page.</p><p class="source"><a href="https://notebook.google.com/notebook/421c61cd-cdec-4818-8c87-8a474986f6dd" style="color:#17606A">notebook.google.com/notebook/421c61cd-cdec-4818-8c87-8a474986f6dd</a></p>
+
+</section></template></div><p>Pour aller plus loin, un carnet Notebook, public, explique tout le projet. Vous lui posez vos questions, et il répond à partir des documents. Un compte Google suffit, et le lien est dans la description. La documentation, les supports et les kits sont sur le site de Foyer. Et pour toute question, Gilles Maury se tient à votre disposition.</p></article>
+<article id="diapo-19"><div class="toile"><template shadowrootmode="open"><style>:host{display:block}*{animation:none}section{padding:112px 128px 160px;background:#F3F1EA;color:#10262E;font-family:'Public Sans',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.sombre{background:#10262E;color:#F3F1EA}
+section.eau{background:#DFE8E5}
+h1,h2,h3{font-family:'Archivo',Arial,sans-serif;margin:0;line-height:1.1}
+h1{font-size:112px;font-weight:800;letter-spacing:-2px}
+h2{font-size:56px;font-weight:700;letter-spacing:-.5px}
+h3{font-size:36px;font-weight:700}
+p,ul,ol{margin:0;font-size:28px}
+ul{padding-left:32px}
+li{margin-bottom:12px}
+.chapo{font-size:36px;line-height:1.35;margin-top:24px;max-width:1500px}
+.source{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;line-height:1.2;color:#4A5F66}
+.sombre .source{color:#A9C2C4}
+.split{display:flex;gap:72px;margin-top:48px;align-items:stretch}
+.gauche{width:660px;display:flex;flex-direction:column;gap:28px}
+.droite{flex:1;display:flex;flex-direction:column}
+.eti{font-size:24px;font-weight:700;color:#A83B0E;margin-bottom:6px}
+.sombre .eti{color:#FF9A62}
+.cadre{box-sizing:border-box;border:3px solid #10262E;border-radius:6px;padding:24px;display:flex;flex-direction:column;gap:16px;background:#F3F1EA}
+.cadre.super{background:#10262E;color:#F3F1EA}
+.cadre.hote{border:3px dashed #1F6F78}
+.nom{font-family:'Archivo',Arial,sans-serif;font-size:28px;font-weight:700;line-height:1.2}
+.note{font-size:24px;line-height:1.3}
+.app{background:#1F6F78;color:#F3F1EA;border-radius:4px;padding:16px 20px;font-size:24px;font-weight:700;line-height:1.25}
+.brique{background:#C9DAD6;border-radius:4px;padding:14px 20px;font-size:24px;line-height:1.25;color:#10262E}
+.rang{display:flex;gap:24px}
+.rang>div{flex:1}
+.quatre{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:56px}
+.trois{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
+table{width:1664px;border-collapse:collapse;margin-top:40px;font-size:24px;line-height:1.3}
+th{font-family:'Archivo',Arial,sans-serif;font-size:28px;text-align:left;padding:14px 20px 14px 0;border-bottom:4px solid #10262E;vertical-align:bottom}
+td{padding:16px 20px 16px 0;border-bottom:1px solid #9FB3B3;vertical-align:top}
+td.cle{font-weight:700}
+tr.choix td{background:#F6D9C6}
+.ok{color:#17606A;font-weight:700}
+.ecrit{color:#4A5F66;font-weight:700}
+.faire{color:#A83B0E;font-weight:700}
+.ligne{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9FB3B3;padding:12px 0;font-size:24px;line-height:1.3}
+.barre{display:flex;height:52px}
+.seg{box-sizing:border-box;font-size:24px;font-weight:700;line-height:52px;text-align:center;height:52px}
+.p{background:#1F6F78;color:#F3F1EA}
+.e{background:#A9C9C5;color:#10262E}
+.a{background:#F0B48F;color:#10262E}
+.haut{padding:32px 24px 40px;gap:24px}
+.large{font-size:28px;padding:16px 0}
+.gros{font-family:'Archivo',Arial,sans-serif;font-size:128px;font-weight:800;letter-spacing:-3px;line-height:1}
+.leg{font-size:30px;line-height:1.35;margin-top:16px}
+.et{font-size:32px;line-height:1.35}
+section{box-sizing:border-box;position:relative;width:1920px;height:1080px;overflow:hidden}</style><section id="commun" class="sombre">
+<h2 style="font-size:68px">Tout est reversé, et vous êtes les bienvenus</h2>
+<div class="rang" style="margin-top:72px;gap:56px"><div style="border-top:3px solid #5FAFB0;padding-top:24px"><div class="nom" style="font-size:36px">Le but</div><div class="et" style="margin-top:16px">Aider chacun à faire mûrir son écosystème, avec des recettes et des preuves ouvertes.</div></div><div style="border-top:3px solid #5FAFB0;padding-top:24px"><div class="nom" style="font-size:36px">L’ASBL en projet</div><div class="et" style="margin-top:16px">Marier action sociale et bien commun numérique. La gouvernance de tout ceci lui sera confiée.</div></div><div style="border-top:3px solid #5FAFB0;padding-top:24px"><div class="nom" style="font-size:36px">Vous</div><div class="et" style="margin-top:16px">Futurs bénévoles ou membres : bienvenue. Un appel gratuit de 30 minutes pour la communauté.</div></div></div>
+<p class="gros" style="font-size:72px;margin-top:84px;color:#FF9A62"><a href="https://www.ecosolva.com" style="color:#FF9A62">www.ecosolva.com</a></p>
+<p class="source">Voix de synthèse : Piper, voix SIWIS, CC BY 4.0. Texte et images produits avec Claude.</p>
+
+</section></template></div><p>Pourquoi faire tout cela ? Pour le reverser publiquement, et aider chacun à faire mûrir son propre écosystème. La suite s’écrit à plusieurs. Une ASBL est en projet, une association sans but lucratif de droit belge, pour marier l’action sociale et le bien commun numérique. La gouvernance de tous ces projets lui sera confiée. Si l’idée vous parle, comme futur bénévole ou comme membre, vous êtes les bienvenus. Et pour les membres de la communauté, Gilles offre un appel gratuit de trente minutes : rendez-vous sur ecosolva.com. À bientôt.</p></article></section>
+<script>
+const r=new ResizeObserver(l=>l.forEach(e=>{const s=e.target.shadowRoot?.querySelector('section');if(s){s.style.transformOrigin='0 0';s.style.transform='scale('+e.contentRect.width/1920+')'}}));
+document.querySelectorAll('.toile').forEach(t=>r.observe(t));
+</script></body></html>
